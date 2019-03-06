@@ -53,10 +53,12 @@
  - comments.php
  - footer.php
  - functions.php
- - gulpfile.js
  - header.php
  - index.php
  - package.json
+ - package-lock.json
+ - composer.json
+ - composer.lock
  - page.php
  - page-tpl-no-sidebar.php
  - postcss.config.css
